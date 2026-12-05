@@ -1,0 +1,1078 @@
+{
+  "updatedAt": "2026-12-05T13:28:20.843Z",
+  "currency": "EUR",
+  "source": "Travelpayouts/Aviasales",
+  "flights": {
+    "mallorca-playa-esperanza": {
+      "origin": "FRA",
+      "price": 57,
+      "month": "2026-12",
+      "departureAt": "2026-12-20",
+      "returnAt": "2026-12-27",
+      "months": {
+        "2026-12": {
+          "price": 57,
+          "departureAt": "2026-12-20",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 80,
+          "departureAt": "2027-01-24",
+          "returnAt": "2027-01-30"
+        },
+        "2027-02": {
+          "price": 122,
+          "departureAt": "2027-02-15",
+          "returnAt": "2027-02-19"
+        },
+        "2027-03": {
+          "price": 154,
+          "departureAt": "2027-03-16",
+          "returnAt": "2027-03-30"
+        },
+        "2027-04": {
+          "price": 129,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-11"
+        },
+        "2027-05": {
+          "price": 164,
+          "departureAt": "2027-05-17",
+          "returnAt": "2027-05-24"
+        }
+      }
+    },
+    "kreta-blue-palace": {
+      "origin": "FRA",
+      "price": 197,
+      "month": "2026-12",
+      "departureAt": "2026-12-09",
+      "returnAt": "2026-12-16",
+      "months": {
+        "2026-12": {
+          "price": 197,
+          "departureAt": "2026-12-09",
+          "returnAt": "2026-12-16"
+        }
+      }
+    },
+    "antalya-titanic-beach": {
+      "origin": "FRA",
+      "price": 148,
+      "month": "2026-12",
+      "departureAt": "2026-12-13",
+      "returnAt": "2026-12-19",
+      "months": {
+        "2026-12": {
+          "price": 148,
+          "departureAt": "2026-12-13",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 152,
+          "departureAt": "2027-01-13",
+          "returnAt": "2027-01-20"
+        },
+        "2027-02": {
+          "price": 179,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-14"
+        },
+        "2027-03": {
+          "price": 176,
+          "departureAt": "2027-03-09",
+          "returnAt": "2027-03-18"
+        },
+        "2027-05": {
+          "price": 218,
+          "departureAt": "2027-05-14",
+          "returnAt": "2027-05-21"
+        }
+      }
+    },
+    "hurghada-jaz-aquamarine": {
+      "origin": "FRA",
+      "price": 188,
+      "month": "2027-01",
+      "departureAt": "2027-01-11",
+      "returnAt": "2027-01-24",
+      "months": {
+        "2026-12": {
+          "price": 193,
+          "departureAt": "2026-12-10",
+          "returnAt": "2026-12-16"
+        },
+        "2027-01": {
+          "price": 188,
+          "departureAt": "2027-01-11",
+          "returnAt": "2027-01-24"
+        },
+        "2027-02": {
+          "price": 190,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-21"
+        },
+        "2027-03": {
+          "price": 232,
+          "departureAt": "2027-03-12",
+          "returnAt": "2027-03-17"
+        },
+        "2027-05": {
+          "price": 280,
+          "departureAt": "2027-05-21",
+          "returnAt": "2027-05-31"
+        }
+      }
+    },
+    "gran-canaria-lopesan": {
+      "origin": "FRA",
+      "price": 151,
+      "month": "2026-12",
+      "departureAt": "2026-12-16",
+      "returnAt": "2026-12-25",
+      "months": {
+        "2026-12": {
+          "price": 151,
+          "departureAt": "2026-12-16",
+          "returnAt": "2026-12-25"
+        },
+        "2027-01": {
+          "price": 170,
+          "departureAt": "2027-01-11",
+          "returnAt": "2027-01-24"
+        },
+        "2027-02": {
+          "price": 244,
+          "departureAt": "2027-02-19",
+          "returnAt": "2027-02-28"
+        }
+      }
+    },
+    "rhodos-mitsis-alila": {
+      "origin": "FRA",
+      "price": 253,
+      "month": "2027-04",
+      "departureAt": "2027-04-16",
+      "returnAt": "2027-04-25",
+      "months": {
+        "2027-03": {
+          "price": 283,
+          "departureAt": "2027-03-19",
+          "returnAt": "2027-03-27"
+        },
+        "2027-04": {
+          "price": 253,
+          "departureAt": "2027-04-16",
+          "returnAt": "2027-04-25"
+        }
+      }
+    },
+    "zypern-olympic-lagoon": {
+      "origin": "FRA",
+      "price": 123,
+      "month": "2027-02",
+      "departureAt": "2027-02-01",
+      "returnAt": "2027-02-06",
+      "months": {
+        "2026-12": {
+          "price": 231,
+          "departureAt": "2026-12-13",
+          "returnAt": "2026-12-16"
+        },
+        "2027-02": {
+          "price": 123,
+          "departureAt": "2027-02-01",
+          "returnAt": "2027-02-06"
+        },
+        "2027-04": {
+          "price": 220,
+          "departureAt": "2027-04-01",
+          "returnAt": "2027-04-08"
+        },
+        "2027-05": {
+          "price": 248,
+          "departureAt": "2027-05-03",
+          "returnAt": "2027-05-07"
+        }
+      }
+    },
+    "madeira-savoy-palace": {
+      "origin": "FRA",
+      "price": 106,
+      "month": "2027-01",
+      "departureAt": "2027-01-10",
+      "returnAt": "2027-01-16",
+      "months": {
+        "2026-12": {
+          "price": 213,
+          "departureAt": "2026-12-10",
+          "returnAt": "2026-12-17"
+        },
+        "2027-01": {
+          "price": 106,
+          "departureAt": "2027-01-10",
+          "returnAt": "2027-01-16"
+        },
+        "2027-02": {
+          "price": 188,
+          "departureAt": "2027-02-18",
+          "returnAt": "2027-02-22"
+        },
+        "2027-03": {
+          "price": 139,
+          "departureAt": "2027-03-07",
+          "returnAt": "2027-03-20"
+        },
+        "2027-04": {
+          "price": 229,
+          "departureAt": "2027-04-11",
+          "returnAt": "2027-04-17"
+        },
+        "2027-05": {
+          "price": 284,
+          "departureAt": "2027-05-02",
+          "returnAt": "2027-05-08"
+        }
+      }
+    },
+    "algarve-vila-vita": {
+      "origin": "FRA",
+      "price": 59,
+      "month": "2027-01",
+      "departureAt": "2027-01-22",
+      "returnAt": "2027-01-24",
+      "months": {
+        "2026-12": {
+          "price": 370,
+          "departureAt": "2026-12-05",
+          "returnAt": "2026-12-07"
+        },
+        "2027-01": {
+          "price": 59,
+          "departureAt": "2027-01-22",
+          "returnAt": "2027-01-24"
+        }
+      }
+    },
+    "dubai-atlantis": {
+      "origin": "FRA",
+      "price": 350,
+      "month": "2027-03",
+      "departureAt": "2027-03-01",
+      "returnAt": "2027-03-07",
+      "months": {
+        "2026-12": {
+          "price": 432,
+          "departureAt": "2026-12-11",
+          "returnAt": "2026-12-25"
+        },
+        "2027-02": {
+          "price": 354,
+          "departureAt": "2027-02-02",
+          "returnAt": "2027-02-11"
+        },
+        "2027-03": {
+          "price": 350,
+          "departureAt": "2027-03-01",
+          "returnAt": "2027-03-07"
+        },
+        "2027-04": {
+          "price": 434,
+          "departureAt": "2027-04-17",
+          "returnAt": "2027-04-28"
+        }
+      }
+    },
+    "malediven-kuramathi": {
+      "origin": "FRA",
+      "price": 573,
+      "month": "2027-04",
+      "departureAt": "2027-04-15",
+      "returnAt": "2027-04-23",
+      "months": {
+        "2026-12": {
+          "price": 682,
+          "departureAt": "2026-12-08",
+          "returnAt": "2026-12-11"
+        },
+        "2027-01": {
+          "price": 579,
+          "departureAt": "2027-01-10",
+          "returnAt": "2027-01-20"
+        },
+        "2027-02": {
+          "price": 576,
+          "departureAt": "2027-02-09",
+          "returnAt": "2027-02-17"
+        },
+        "2027-03": {
+          "price": 578,
+          "departureAt": "2027-03-06",
+          "returnAt": "2027-03-13"
+        },
+        "2027-04": {
+          "price": 573,
+          "departureAt": "2027-04-15",
+          "returnAt": "2027-04-23"
+        },
+        "2027-05": {
+          "price": 604,
+          "departureAt": "2027-05-02",
+          "returnAt": "2027-05-08"
+        }
+      }
+    },
+    "thailand-khaolak": {
+      "origin": "FRA",
+      "price": 520,
+      "month": "2027-03",
+      "departureAt": "2027-03-06",
+      "returnAt": "2027-03-19",
+      "months": {
+        "2026-12": {
+          "price": 526,
+          "departureAt": "2026-12-09",
+          "returnAt": "2026-12-24"
+        },
+        "2027-01": {
+          "price": 570,
+          "departureAt": "2027-01-09",
+          "returnAt": "2027-01-19"
+        },
+        "2027-02": {
+          "price": 635,
+          "departureAt": "2027-02-02",
+          "returnAt": "2027-02-16"
+        },
+        "2027-03": {
+          "price": 520,
+          "departureAt": "2027-03-06",
+          "returnAt": "2027-03-19"
+        },
+        "2027-04": {
+          "price": 601,
+          "departureAt": "2027-04-09",
+          "returnAt": "2027-04-22"
+        }
+      }
+    },
+    "hurghada-dana-beach": {
+      "origin": "FRA",
+      "price": 188,
+      "month": "2027-01",
+      "departureAt": "2027-01-11",
+      "returnAt": "2027-01-24",
+      "months": {
+        "2026-12": {
+          "price": 193,
+          "departureAt": "2026-12-10",
+          "returnAt": "2026-12-16"
+        },
+        "2027-01": {
+          "price": 188,
+          "departureAt": "2027-01-11",
+          "returnAt": "2027-01-24"
+        },
+        "2027-02": {
+          "price": 190,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-21"
+        },
+        "2027-03": {
+          "price": 232,
+          "departureAt": "2027-03-12",
+          "returnAt": "2027-03-17"
+        },
+        "2027-05": {
+          "price": 280,
+          "departureAt": "2027-05-21",
+          "returnAt": "2027-05-31"
+        }
+      }
+    },
+    "mallorca-pure-salt": {
+      "origin": "FRA",
+      "price": 57,
+      "month": "2026-12",
+      "departureAt": "2026-12-20",
+      "returnAt": "2026-12-27",
+      "months": {
+        "2026-12": {
+          "price": 57,
+          "departureAt": "2026-12-20",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 80,
+          "departureAt": "2027-01-24",
+          "returnAt": "2027-01-30"
+        },
+        "2027-02": {
+          "price": 122,
+          "departureAt": "2027-02-15",
+          "returnAt": "2027-02-19"
+        },
+        "2027-03": {
+          "price": 154,
+          "departureAt": "2027-03-16",
+          "returnAt": "2027-03-30"
+        },
+        "2027-04": {
+          "price": 129,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-11"
+        },
+        "2027-05": {
+          "price": 164,
+          "departureAt": "2027-05-17",
+          "returnAt": "2027-05-24"
+        }
+      }
+    },
+    "fuerteventura-rio-calma": {
+      "origin": "FRA",
+      "price": 164,
+      "month": "2026-12",
+      "departureAt": "2026-12-12",
+      "returnAt": "2026-12-19",
+      "months": {
+        "2026-12": {
+          "price": 164,
+          "departureAt": "2026-12-12",
+          "returnAt": "2026-12-19"
+        },
+        "2027-04": {
+          "price": 221,
+          "departureAt": "2027-04-12",
+          "returnAt": "2027-04-17"
+        }
+      }
+    },
+    "ibiza-grand-palladium": {
+      "origin": "FRA",
+      "price": 159,
+      "month": "2027-03",
+      "departureAt": "2027-03-08",
+      "returnAt": "2027-03-12",
+      "months": {
+        "2027-03": {
+          "price": 159,
+          "departureAt": "2027-03-08",
+          "returnAt": "2027-03-12"
+        }
+      }
+    },
+    "kroatien-valamar": {
+      "origin": "FRA",
+      "price": 189,
+      "month": "2027-05",
+      "departureAt": "2027-05-26",
+      "returnAt": "2027-05-30",
+      "months": {
+        "2027-05": {
+          "price": 189,
+          "departureAt": "2027-05-26",
+          "returnAt": "2027-05-30"
+        }
+      }
+    },
+    "bulgarien-goldstrand": {
+      "origin": "FRA",
+      "price": 96,
+      "month": "2027-01",
+      "departureAt": "2027-01-13",
+      "returnAt": "2027-01-15",
+      "months": {
+        "2026-12": {
+          "price": 123,
+          "departureAt": "2026-12-09",
+          "returnAt": "2026-12-16"
+        },
+        "2027-01": {
+          "price": 96,
+          "departureAt": "2027-01-13",
+          "returnAt": "2027-01-15"
+        },
+        "2027-04": {
+          "price": 121,
+          "departureAt": "2027-04-12",
+          "returnAt": "2027-04-23"
+        }
+      }
+    },
+    "marokko-agadir": {
+      "origin": "FRA",
+      "price": 76,
+      "month": "2026-12",
+      "departureAt": "2026-12-12",
+      "returnAt": "2026-12-19",
+      "months": {
+        "2026-12": {
+          "price": 76,
+          "departureAt": "2026-12-12",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 134,
+          "departureAt": "2027-01-10",
+          "returnAt": "2027-01-17"
+        }
+      }
+    },
+    "tuerkei-side-barut": {
+      "origin": "FRA",
+      "price": 148,
+      "month": "2026-12",
+      "departureAt": "2026-12-13",
+      "returnAt": "2026-12-19",
+      "months": {
+        "2026-12": {
+          "price": 148,
+          "departureAt": "2026-12-13",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 152,
+          "departureAt": "2027-01-13",
+          "returnAt": "2027-01-20"
+        },
+        "2027-02": {
+          "price": 179,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-14"
+        },
+        "2027-03": {
+          "price": 176,
+          "departureAt": "2027-03-09",
+          "returnAt": "2027-03-18"
+        },
+        "2027-05": {
+          "price": 218,
+          "departureAt": "2027-05-14",
+          "returnAt": "2027-05-21"
+        }
+      }
+    },
+    "aegypten-marsa-alam": {
+      "origin": "FRA",
+      "price": 318,
+      "month": "2026-12",
+      "departureAt": "2026-12-09",
+      "returnAt": "2026-12-26",
+      "months": {
+        "2026-12": {
+          "price": 318,
+          "departureAt": "2026-12-09",
+          "returnAt": "2026-12-26"
+        },
+        "2027-01": {
+          "price": 499,
+          "departureAt": "2027-01-03",
+          "returnAt": "2027-01-10"
+        }
+      }
+    },
+    "chalkidiki-sani": {
+      "origin": "FRA",
+      "price": 157,
+      "month": "2027-05",
+      "departureAt": "2027-05-05",
+      "returnAt": "2027-05-12",
+      "months": {
+        "2026-12": {
+          "price": 371,
+          "departureAt": "2026-12-24",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 217,
+          "departureAt": "2027-01-16",
+          "returnAt": "2027-01-19"
+        },
+        "2027-03": {
+          "price": 186,
+          "departureAt": "2027-03-03",
+          "returnAt": "2027-03-07"
+        },
+        "2027-05": {
+          "price": 157,
+          "departureAt": "2027-05-05",
+          "returnAt": "2027-05-12"
+        }
+      }
+    },
+    "marbella-don-carlos": {
+      "origin": "FRA",
+      "price": 56,
+      "month": "2027-01",
+      "departureAt": "2027-01-01",
+      "returnAt": "2027-01-22",
+      "months": {
+        "2026-12": {
+          "price": 128,
+          "departureAt": "2026-12-20",
+          "returnAt": "2026-12-26"
+        },
+        "2027-01": {
+          "price": 56,
+          "departureAt": "2027-01-01",
+          "returnAt": "2027-01-22"
+        },
+        "2027-02": {
+          "price": 107,
+          "departureAt": "2027-02-18",
+          "returnAt": "2027-02-21"
+        },
+        "2027-03": {
+          "price": 167,
+          "departureAt": "2027-03-16",
+          "returnAt": "2027-03-30"
+        },
+        "2027-05": {
+          "price": 276,
+          "departureAt": "2027-05-26",
+          "returnAt": "2027-05-29"
+        }
+      }
+    },
+    "lanzarote-princesa-yaiza": {
+      "origin": "FRA",
+      "price": 292,
+      "month": "2027-04",
+      "departureAt": "2027-04-18",
+      "returnAt": "2027-04-25",
+      "months": {
+        "2027-04": {
+          "price": 292,
+          "departureAt": "2027-04-18",
+          "returnAt": "2027-04-25"
+        }
+      }
+    },
+    "sizilien-taormina": {
+      "origin": "FRA",
+      "price": 62,
+      "month": "2027-01",
+      "departureAt": "2027-01-22",
+      "returnAt": "2027-01-25",
+      "months": {
+        "2026-12": {
+          "price": 63,
+          "departureAt": "2026-12-11",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 62,
+          "departureAt": "2027-01-22",
+          "returnAt": "2027-01-25"
+        },
+        "2027-02": {
+          "price": 103,
+          "departureAt": "2027-02-01",
+          "returnAt": "2027-02-03"
+        }
+      }
+    },
+    "djerba-radisson": {
+      "origin": "FRA",
+      "price": 245,
+      "month": "2027-01",
+      "departureAt": "2027-01-12",
+      "returnAt": "2027-01-16",
+      "months": {
+        "2027-01": {
+          "price": 245,
+          "departureAt": "2027-01-12",
+          "returnAt": "2027-01-16"
+        },
+        "2027-03": {
+          "price": 301,
+          "departureAt": "2027-03-02",
+          "returnAt": "2027-03-09"
+        }
+      }
+    },
+    "kapverden-riu-sal": {
+      "origin": "FRA",
+      "price": 521,
+      "month": "2027-01",
+      "departureAt": "2027-01-01",
+      "returnAt": "2027-01-08",
+      "months": {
+        "2027-01": {
+          "price": 521,
+          "departureAt": "2027-01-01",
+          "returnAt": "2027-01-08"
+        }
+      }
+    },
+    "domrep-punta-cana": {
+      "origin": "FRA",
+      "price": 695,
+      "month": "2027-04",
+      "departureAt": "2027-04-07",
+      "returnAt": "2027-04-20",
+      "months": {
+        "2026-12": {
+          "price": 741,
+          "departureAt": "2026-12-08",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 696,
+          "departureAt": "2027-01-11",
+          "returnAt": "2027-01-24"
+        },
+        "2027-02": {
+          "price": 698,
+          "departureAt": "2027-02-01",
+          "returnAt": "2027-02-11"
+        },
+        "2027-03": {
+          "price": 718,
+          "departureAt": "2027-03-02",
+          "returnAt": "2027-03-25"
+        },
+        "2027-04": {
+          "price": 695,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-20"
+        },
+        "2027-05": {
+          "price": 739,
+          "departureAt": "2027-05-16",
+          "returnAt": "2027-05-26"
+        }
+      }
+    },
+    "mallorca-cala-millor": {
+      "origin": "FRA",
+      "price": 57,
+      "month": "2026-12",
+      "departureAt": "2026-12-20",
+      "returnAt": "2026-12-27",
+      "months": {
+        "2026-12": {
+          "price": 57,
+          "departureAt": "2026-12-20",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 80,
+          "departureAt": "2027-01-24",
+          "returnAt": "2027-01-30"
+        },
+        "2027-02": {
+          "price": 122,
+          "departureAt": "2027-02-15",
+          "returnAt": "2027-02-19"
+        },
+        "2027-03": {
+          "price": 154,
+          "departureAt": "2027-03-16",
+          "returnAt": "2027-03-30"
+        },
+        "2027-04": {
+          "price": 129,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-11"
+        },
+        "2027-05": {
+          "price": 164,
+          "departureAt": "2027-05-17",
+          "returnAt": "2027-05-24"
+        }
+      }
+    },
+    "mallorca-jumeirah-soller": {
+      "origin": "FRA",
+      "price": 57,
+      "month": "2026-12",
+      "departureAt": "2026-12-20",
+      "returnAt": "2026-12-27",
+      "months": {
+        "2026-12": {
+          "price": 57,
+          "departureAt": "2026-12-20",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 80,
+          "departureAt": "2027-01-24",
+          "returnAt": "2027-01-30"
+        },
+        "2027-02": {
+          "price": 122,
+          "departureAt": "2027-02-15",
+          "returnAt": "2027-02-19"
+        },
+        "2027-03": {
+          "price": 154,
+          "departureAt": "2027-03-16",
+          "returnAt": "2027-03-30"
+        },
+        "2027-04": {
+          "price": 129,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-11"
+        },
+        "2027-05": {
+          "price": 164,
+          "departureAt": "2027-05-17",
+          "returnAt": "2027-05-24"
+        }
+      }
+    },
+    "costa-brava-rigat": {
+      "origin": "FRA",
+      "price": 63,
+      "month": "2027-01",
+      "departureAt": "2027-01-14",
+      "returnAt": "2027-01-21",
+      "months": {
+        "2026-12": {
+          "price": 78,
+          "departureAt": "2026-12-14",
+          "returnAt": "2026-12-16"
+        },
+        "2027-01": {
+          "price": 63,
+          "departureAt": "2027-01-14",
+          "returnAt": "2027-01-21"
+        },
+        "2027-02": {
+          "price": 66,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-11"
+        },
+        "2027-03": {
+          "price": 79,
+          "departureAt": "2027-03-01",
+          "returnAt": "2027-03-03"
+        },
+        "2027-04": {
+          "price": 139,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-14"
+        },
+        "2027-05": {
+          "price": 156,
+          "departureAt": "2027-05-26",
+          "returnAt": "2027-05-28"
+        }
+      }
+    },
+    "barcelona-hotel-arts": {
+      "origin": "FRA",
+      "price": 63,
+      "month": "2027-01",
+      "departureAt": "2027-01-14",
+      "returnAt": "2027-01-21",
+      "months": {
+        "2026-12": {
+          "price": 78,
+          "departureAt": "2026-12-14",
+          "returnAt": "2026-12-16"
+        },
+        "2027-01": {
+          "price": 63,
+          "departureAt": "2027-01-14",
+          "returnAt": "2027-01-21"
+        },
+        "2027-02": {
+          "price": 66,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-11"
+        },
+        "2027-03": {
+          "price": 79,
+          "departureAt": "2027-03-01",
+          "returnAt": "2027-03-03"
+        },
+        "2027-04": {
+          "price": 139,
+          "departureAt": "2027-04-07",
+          "returnAt": "2027-04-14"
+        },
+        "2027-05": {
+          "price": 156,
+          "departureAt": "2027-05-26",
+          "returnAt": "2027-05-28"
+        }
+      }
+    },
+    "kreta-creta-maris": {
+      "origin": "FRA",
+      "price": 197,
+      "month": "2026-12",
+      "departureAt": "2026-12-09",
+      "returnAt": "2026-12-16",
+      "months": {
+        "2026-12": {
+          "price": 197,
+          "departureAt": "2026-12-09",
+          "returnAt": "2026-12-16"
+        }
+      }
+    },
+    "belek-regnum-carya": {
+      "origin": "FRA",
+      "price": 148,
+      "month": "2026-12",
+      "departureAt": "2026-12-13",
+      "returnAt": "2026-12-19",
+      "months": {
+        "2026-12": {
+          "price": 148,
+          "departureAt": "2026-12-13",
+          "returnAt": "2026-12-19"
+        },
+        "2027-01": {
+          "price": 152,
+          "departureAt": "2027-01-13",
+          "returnAt": "2027-01-20"
+        },
+        "2027-02": {
+          "price": 179,
+          "departureAt": "2027-02-07",
+          "returnAt": "2027-02-14"
+        },
+        "2027-03": {
+          "price": 176,
+          "departureAt": "2027-03-09",
+          "returnAt": "2027-03-18"
+        },
+        "2027-05": {
+          "price": 218,
+          "departureAt": "2027-05-14",
+          "returnAt": "2027-05-21"
+        }
+      }
+    },
+    "sharm-rixos": {
+      "origin": "FRA",
+      "price": 148,
+      "month": "2027-02",
+      "departureAt": "2027-02-06",
+      "returnAt": "2027-02-12",
+      "months": {
+        "2026-12": {
+          "price": 180,
+          "departureAt": "2026-12-13",
+          "returnAt": "2026-12-17"
+        },
+        "2027-01": {
+          "price": 161,
+          "departureAt": "2027-01-14",
+          "returnAt": "2027-01-21"
+        },
+        "2027-02": {
+          "price": 148,
+          "departureAt": "2027-02-06",
+          "returnAt": "2027-02-12"
+        },
+        "2027-03": {
+          "price": 195,
+          "departureAt": "2027-03-08",
+          "returnAt": "2027-03-11"
+        }
+      }
+    },
+    "amalfi-santa-caterina": {
+      "origin": "FRA",
+      "price": 198,
+      "month": "2027-01",
+      "departureAt": "2027-01-04",
+      "returnAt": "2027-01-09",
+      "months": {
+        "2026-12": {
+          "price": 288,
+          "departureAt": "2026-12-25",
+          "returnAt": "2026-12-27"
+        },
+        "2027-01": {
+          "price": 198,
+          "departureAt": "2027-01-04",
+          "returnAt": "2027-01-09"
+        }
+      }
+    },
+    "kalabrien-falkensteiner": {
+      "origin": "FRA",
+      "price": 33,
+      "month": "2027-01",
+      "departureAt": "2027-01-18",
+      "returnAt": "2027-01-25",
+      "months": {
+        "2026-12": {
+          "price": 250,
+          "departureAt": "2026-12-21",
+          "returnAt": "2026-12-23"
+        },
+        "2027-01": {
+          "price": 33,
+          "departureAt": "2027-01-18",
+          "returnAt": "2027-01-25"
+        }
+      }
+    },
+    "jesolo-almar": {
+      "origin": "FRA",
+      "price": 150,
+      "month": "2027-01",
+      "departureAt": "2027-01-15",
+      "returnAt": "2027-01-19",
+      "months": {
+        "2027-01": {
+          "price": 150,
+          "departureAt": "2027-01-15",
+          "returnAt": "2027-01-19"
+        },
+        "2027-04": {
+          "price": 158,
+          "departureAt": "2027-04-09",
+          "returnAt": "2027-04-12"
+        }
+      }
+    },
+    "cascais-villa-italia": {
+      "origin": "FRA",
+      "price": 124,
+      "month": "2027-01",
+      "departureAt": "2027-01-28",
+      "returnAt": "2027-01-31",
+      "months": {
+        "2026-12": {
+          "price": 158,
+          "departureAt": "2026-12-10",
+          "returnAt": "2026-12-23"
+        },
+        "2027-01": {
+          "price": 124,
+          "departureAt": "2027-01-28",
+          "returnAt": "2027-01-31"
+        },
+        "2027-02": {
+          "price": 156,
+          "departureAt": "2027-02-15",
+          "returnAt": "2027-02-19"
+        },
+        "2027-03": {
+          "price": 248,
+          "departureAt": "2027-03-05",
+          "returnAt": "2027-03-08"
+        },
+        "2027-04": {
+          "price": 254,
+          "departureAt": "2027-04-16",
+          "returnAt": "2027-04-21"
+        },
+        "2027-05": {
+          "price": 216,
+          "departureAt": "2027-05-01",
+          "returnAt": "2027-05-11"
+        }
+      }
+    }
+  }
+}
